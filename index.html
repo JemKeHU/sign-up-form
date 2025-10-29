@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-up Form</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="funny_icon.png">
+</head>
+<body>
+    <div id="logo">
+        <img class="logo-image" src="funny_logo.png" alt="funny logo">
+    </div>
+    <div id="main-container">
+        <div class="top-message">
+            <p class="message padded">This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams.
+Sign up now to get started.</p>
+            <p class="message">You <i>know</i> you want to.</p>
+        </div>
+        <div class="sign-form">
+            <h3 class="form-message">Let's do this!</h3>
+            <form id="signup" action="https://httpbin.org/post" method="post">
+                <div class="part-one">
+                    <div>
+                        <label class="small" for="first_name">FIRST NAME</label>
+                        <input type="text" id="first_name" name="first_name" minlength="3" maxlength="30" required>
+                    </div>
+                    <div>
+                        <label class="small" for="email">EMAIL</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div>
+                        <label class="small" for="password">PASSWORD</label>
+                        <input type="password" id="password" name="password" minlength="5" maxlength="20" required>
+                    </div>
+                </div>
+                <div class="part-two">
+                    <div>
+                        <label class="small" for="last_name">LAST NAME</label>
+                        <input type="text" id="last_name" name="last_name" minlength="3" maxlength="30" required>
+                    </div>
+                    <div>
+                        <label class="small" for="phone_number">PHONE NUMBER</label>
+                        <input type="tel" id="phone_number" name="phone_number" pattern="\d{3}-\d{3}-\d{4}" required>
+                    </div>
+                    <div>
+                        <label class="small" for="repeat_password">REPEAT PASWWORD</label>
+                        <input type="password" id="repeat_password" name="repeat_password" minlength="5" maxlength="20" required>
+                    </div>
+                </div>
+            </form>
+        </div>
+        <div class="submit-form">
+            <button class="submit-button" type="submit" form="signup">Create Account</button>
+            <p class="submit-message">Already have an account? <a class="login-link" href="#">Log in</a></p>
+        </div>
+    </div>
+</body>
+</html>
